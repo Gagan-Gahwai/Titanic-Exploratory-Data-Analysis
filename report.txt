@@ -1,0 +1,22 @@
+Exploratory Data Analysis (EDA) Report
+======================================
+
+Dataset:
+Titanic Dataset
+
+Summary:
+- Loaded the Titanic dataset using Pandas.
+- Computed summary statistics such as mean, median, variance, and standard deviation.
+- Visualized the distribution of Age using a histogram.
+- Analyzed the relationship between Age and Fare using a scatter plot.
+- Identified outliers in Fare using a box plot.
+- Generated a correlation heatmap to understand relationships among numerical features.
+
+Key Findings:
+- The Age column shows a wide distribution of passengers.
+- Fare contains several outliers.
+- Most numerical features have weak to moderate correlations.
+- The heatmap provides a clear overview of feature relationships.
+
+Conclusion:
+Exploratory Data Analysis helped understand the structure of the dataset, identify patterns, detect outliers, and explore relationships between variables before applying machine learning models.
